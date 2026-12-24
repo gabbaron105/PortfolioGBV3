@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gabriel Baron – full-stack developer</title>
+  <meta name="description" content="Pokój Gabriela Barona, full-stack developera. Projekty wiszą na tablicy, reszta jest na biurku.">
+  <meta name="theme-color" content="#0b1413">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%2314302b'/><path d='M9 13a7 7 0 0 1 14 0z' fill='%23ffb35c'/><path d='M16 13v11M11 25h10' stroke='%23f3e9d8' stroke-width='2.5' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <canvas id="scene"></canvas>
+  <div id="shade"></div>
+
+  <header>
+    <button id="home"></button>
+    <button id="burger" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </header>
+
+  <div id="title"><h1>Gabriel Baron</h1><p id="role"></p></div>
+  <div id="spots"></div>
+
+  <nav id="menu" inert><ul id="links"></ul><div id="extras"></div></nav>
+
+  <section id="project" class="panel" hidden></section>
+  <section id="about" class="panel" hidden></section>
+  <section id="contact" class="panel" hidden></section>
+  <section id="game" class="panel" hidden></section>
+  <div id="cells"></div>
+  <div id="dark"></div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
