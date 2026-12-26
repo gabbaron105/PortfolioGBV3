@@ -8,7 +8,7 @@ import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import photo from './photo.jpg';
-import { projects, skills, words } from './content.js';
+import { projects, skills, jobs, schools, words } from './content.js';
 import { rain } from './rain.js';
 
 const $ = (id) => document.getElementById(id);
@@ -37,9 +37,12 @@ function fillProject(p) {
 function fillAbout() {
   const list = el('dl');
   for (const [name, items] of skills) list.append(el('dt', {}, name[lang] ?? name), el('dd', {}, items));
+  const timeline = (items) => el('ul', { className: 'cv' }, ...items.map((x) => el('li', {},
+    el('strong', {}, x[lang][0]), el('span', {}, x.where), el('span', {}, x.when[lang]), ...x[lang].slice(1).map((t) => el('p', {}, t)))));
   $('about').replaceChildren(el('div', { className: 'cols' },
-    el('div', {}, el('img', { src: photo, alt: 'Gabriel Baron' }), el('h2', { tabIndex: -1 }, w.about), ...w.bio.map((t) => el('p', {}, t))),
-    el('div', {}, el('h3', {}, w.tech), list)));
+    el('div', {}, el('img', { src: photo, alt: 'Gabriel Baron' }), el('h2', { tabIndex: -1 }, w.about), ...w.bio.map((t) => el('p', {}, t)),
+      el('h3', {}, w.jobs), timeline(jobs)),
+    el('div', {}, el('h3', {}, w.schools), timeline(schools), el('h3', {}, w.tech), list, el('h3', {}, w.langs), el('p', {}, w.speak))));
 }
 const draft = {};
 function fillContact() {

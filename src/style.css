@@ -75,7 +75,9 @@ body:not(.inside) #home, .menu #home { visibility: hidden; }
 #about img { width: 132px; height: 132px; object-fit: cover; border-radius: 14px; margin-bottom: 20px; }
 #about h2 { font-size: clamp(32px, 4vw, 50px); margin-bottom: 16px; }
 #about .cols p { margin-bottom: 14px; }
-#about h3 { font-size: 26px; margin-bottom: 12px; }
+#about h3 { font-size: 26px; margin-bottom: 12px; } #about * + h3 { margin-top: 32px; }
+#about .cv { list-style: none; margin: 0; padding: 0; } #about .cv li + li { margin-top: 20px; }
+#about .cv strong, #about .cv span { display: block; } #about .cv strong { color: var(--lamp); } #about .cv span { font-size: 16px; color: #d9c7a8; } #about .cv p { margin: 6px 0 0; }
 #about dl { margin: 0; } #about dt { font-weight: 700; color: var(--lamp); } #about dd { margin: 0 0 14px; }
 
 /* Kontakt: treść dokładnie na ekranie telefonu */
