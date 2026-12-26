@@ -32,7 +32,7 @@ export const skills = [
 
 // Doświadczenie i edukacja z CV, od najnowszych
 export const jobs = [
-  { when: { pl: '05/2024 – obecnie', en: '05/2024 – present' }, where: 'ISS, Warszawa',
+  { when: { pl: '04/2026 – obecnie', en: '04/2026 – present' }, where: 'ISS, Warszawa',
     pl: ['Pomoc w sprawach administracyjnych', 'Zastępuję pracowników na różnych stanowiskach: wsparcie IT, recepcja, pomoc techniczna i administracja. Pomagam w bieżących problemach technicznych i organizacyjnych.'],
     en: ['Administrative support', 'I cover for colleagues in different roles: IT support, reception, technical help and administration. I help with day-to-day technical and organisational problems.'] },
   { when: { pl: '06/2025 – 04/2026', en: '06/2025 – 04/2026' }, where: 'ISS, Warszawa',
